@@ -101,6 +101,12 @@ ninja.data = [{
           section: "News",},{id: "news-paper-our-papers-entitled-enola-linear-space-and-low-overhead-control-flow-attestation-for-microcontroller-based-systems-will-appear-in-ieee-acm-emsoft-26",
           title: '[Paper] Our papers entitled “ENOLA: Linear-Space and Low-Overhead Control-Flow Attestation for Microcontroller-based Systems”...',
           description: "",
+          section: "News",},{id: "news-paper-our-paper-entitled-authcred-authenticated-protection-of-linux-task-credentials-will-appear-in-usenix-security-27",
+          title: '[Paper] Our paper entitled “AuthCred: Authenticated Protection of Linux Task Credentials” will appear...',
+          description: "",
+          section: "News",},{id: "news-graduation-congratulations-to-dr-zheyuan-ma-on-completing-the-phd-with-the-dissertation-multi-perspective-security-for-microcontrollers-zheyuan-will-join-toshiba-america-inc-as-a-staff-r-amp-amp-d-engineer",
+          title: '[Graduation] Congratulations to Dr. Zheyuan Ma on completing the PhD with the dissertation...',
+          description: "",
           section: "News",},{id: "projects-baidu-autodriving-ctf-2021",
           title: 'Baidu AutoDriving CTF 2021',
           description: "Team Cacti (Nishant Vishwamitra, Zheyuan Ma, Shaik Sabiha, Xi Tan, Qiqing Huang, Feng Wei) advised by Dr. Zhao and Dr. Hu placed 5th in Baidu AutoDriving CTF 2021 during the COVID-19 pandemic. Read the news at here",
@@ -281,6 +287,11 @@ ninja.data = [{
           description: "University at Buffalo, 2024  Assistant Professor at University of Colorado Colorado Springs",
           section: "Projects",handler: () => {
               window.location.href = "/projects/PhD_Alumni/Xi/";
+            },},{id: "projects-zheyuan-ma",
+          title: 'Zheyuan Ma',
+          description: "University at Buffalo, 2026  Toshiba America, Inc.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/PhD_Alumni/Zheyuan/";
             },},{id: "projects-bora-arcak",
           title: 'Bora Arcak',
           description: "Co-advised with Engin Kirda  Fall 2026 -",
@@ -321,11 +332,6 @@ ninja.data = [{
           description: "Fall 2025 -",
           section: "Projects",handler: () => {
               window.location.href = "/projects/PhD_Students/Xiaocong/";
-            },},{id: "projects-zheyuan-ma",
-          title: 'Zheyuan Ma',
-          description: "Fall 2021 -",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/PhD_Students/Zheyuan/";
             },},{id: "projects-charles-wiechec",
           title: 'Charles Wiechec',
           description: "Fall 2021  Major advisor Dr. Lukasz Ziarek",
